@@ -1,0 +1,13 @@
+Welcome!
+
+This is part of the internal COMPASS and CLAS12 analysis work by Nicholaus Trotta (nicholaus.trotta@uconn.edu)
+
+This work is part of the larger UConn COMPASS group. For DVCS analysis, https://github.com/gursimrankainth/git_COMPASS/wiki
+
+
+
+References:
+
+    PHAST: https://ges.web.cern.ch/ges/phast/index.html
+    CERN Gitlab: https://gitlab.cern.ch/compass/dvcs_sidis/
+    COMPASS Homepage: https://wwwcompass.cern.ch/
