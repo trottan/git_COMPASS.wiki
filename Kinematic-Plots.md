@@ -1,10 +1,10 @@
 This page looks at the kinematic plots for the compass analysis. 
 
 First is the entire data set (2016 period 8) with no kinematic cuts being made:
-
+[View PDF](https://github.com/trottan/git_COMPASS/blob/main/pics/PlotsNoCuts.pdf)
 
 Next are the plots after all variables have been cut:
-
+[View PDF](https://github.com/trottan/git_COMPASS/blob/main/pics/PlotswithCuts.pdf)
 
 **Note kinematic cuts are shown directly on plots; These are not intended to be shown outside this one pdf**
 
