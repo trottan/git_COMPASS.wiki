@@ -2,6 +2,7 @@
 * Created a new page for the kinematic plots
   * You can see the different particle dist, and exclusive kinematic variables
   * this was done both before and after kinematic variable cuts
+  * this was done for the entire 2016 run period 8
 * My SDME errors are becoming slightly better, but are still low
 
 
