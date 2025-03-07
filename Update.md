@@ -1,3 +1,10 @@
+# March 7th 2025
+* Created a new page for the kinematic plots
+  * You can see the different particle dist, and exclusive kinematic variables
+  * this was done both before and after kinematic variable cuts
+* My SDME errors are becoming slightly better, but are still low
+
+
 # Feb 28th 2025
 
 * Data kinematics works
