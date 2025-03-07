@@ -1,8 +1,7 @@
 Welcome!
 
 This is part of the internal COMPASS and CLAS12 analysis work by Nicholaus Trotta (nicholaus.trotta@uconn.edu)
-
-https://github.com/trottan/git_COMPASS/wiki/Update
+For weekly updates, https://github.com/trottan/git_COMPASS/wiki/Update
 
 
 This work is part of the larger UConn COMPASS group. For DVCS analysis, https://github.com/gursimrankainth/git_COMPASS/wiki
