@@ -1,3 +1,8 @@
+# March 14th 2025
+* Update my script so the muon selection is the same as Gursimran
+  * Kinematic plots updated
+
+
 # March 7th 2025
 * Created a new page for the kinematic plots
   * You can see the different particle dist, and exclusive kinematic variables
