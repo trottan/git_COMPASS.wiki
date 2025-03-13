@@ -1,6 +1,7 @@
 # March 14th 2025
 * Update my script so the muon selection is the same as Gursimran
   * Kinematic plots updated
+    *No cuts has been updated to have the Q2 > 0.8 GeV2 cut
 
 
 # March 7th 2025
