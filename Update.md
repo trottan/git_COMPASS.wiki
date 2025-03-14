@@ -2,6 +2,7 @@
 * Update my script so the muon selection is the same as Gursimran
   * Kinematic plots updated
     * No cuts has been updated to have the Q2 > 0.8 GeV2 cut
+* My SDME values and errors are close to those found in 2012
 
 
 # March 7th 2025
