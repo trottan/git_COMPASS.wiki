@@ -1,3 +1,8 @@
+#March 21st 2025
+* Working on creating similar exclusive cuts as COMPASS
+  * https://github.com/trottan/git_COMPASS/tree/main/pics
+  * Still on going
+
 # March 14th 2025
 * Update my script so the muon selection is the same as Gursimran
   * Kinematic plots updated
