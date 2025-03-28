@@ -1,3 +1,15 @@
+# March 28th, 2025
+* Updated my presentation with full stats of 2016 data
+* Worked on getting the background subtraction produre setup
+  * Showed this during the weekly meeting
+  * Started creating 3D binning. Sample here: https://github.com/trottan/git_COMPASS/blob/main/pics/Q2vsXb_CompassBins.pdf
+* Need more simulations for P04-P08
+  * This is required for 3D as one run period doesn't have enough stats
+* Angles for Angular Distrubutions with full stats:
+  * https://github.com/trottan/git_COMPASS/blob/main/pics/Compass_angles.pdf
+* Reseaon for pt2 cuts:
+  * to remove events with poorly determined azimuthal angle (lower limit) and to suppress SIDIS background (upper limit)
+
 # March 21st, 2025
 * Updated my kinematic plots with new nu cut and all stats from periods 4,5,6,7,8,9 (These are the only good run periods for 2016 data)
   * https://github.com/trottan/git_COMPASS/tree/main/pics 
