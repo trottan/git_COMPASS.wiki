@@ -1,3 +1,12 @@
+# April 4th, 2025
+* Started the 1D binning of Q2 for COMPASS data
+  * Compared it to HEPGEN
+* Start background subtraction process
+  * Made script for interpolate the background fraction using the 1D binning scheme
+* Found bug in SDME extraction code
+  * Values are much closer to those of 2012
+
+
 # March 28th, 2025
 * Updated my presentation with full stats of 2016 data
 * Worked on getting the background subtraction produre setup
