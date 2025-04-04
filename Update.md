@@ -3,6 +3,7 @@
   * Compared it to HEPGEN
 * Start background subtraction process
   * Made script for interpolate the background fraction using the 1D binning scheme
+  * Bugged
 * Found bug in SDME extraction code
   * Values are much closer to those of 2012
 
