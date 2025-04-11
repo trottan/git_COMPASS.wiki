@@ -1,3 +1,13 @@
+# April 11th, 2025
+* Completed the 1D binning interpolate function to remove the background from the rho events
+  * see my presentation (slide 33-50) for all the plots for subtraction the background, using this function and reweighting W for hepgen and comparison between the two
+
+* I found a bug with the SDME code: The weights for the MC part were not being applied to all events. 
+  * My fit is still over-fitting when I have a very high number of events
+  * fit is good on the magnitude of 1e3 events
+  * Need to apply the newly made reweight too
+
+
 # April 4th, 2025
 * Started the 1D binning of Q2 for COMPASS data
   * Compared it to HEPGEN
