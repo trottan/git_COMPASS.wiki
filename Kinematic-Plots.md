@@ -1,8 +1,8 @@
-# 2016 Period 8
+# These are for all run periods
 
 This page looks at the kinematic plots for the compass analysis. 
 
-First is the entire data set (2016 period 8) with no kinematic cuts being made:
+First is the entire data set (2016 all run periods) with no kinematic cuts being made:
 [View PDF](https://github.com/trottan/git_COMPASS/blob/main/pics/PlotsNoCuts.pdf)
 
 Next are the plots after all variables have been cut:
