@@ -1,6 +1,6 @@
 # These are for all run periods
 
-This page looks at the kinematic plots for the compass analysis. 
+This page looks at the kinematic plots for the compass analysis.  (I am using the uDSTs found on COMPASS lxplus server)
 
 First is the entire data set (2016 all run periods) with no kinematic cuts being made:
 [View PDF](https://github.com/trottan/git_COMPASS/blob/main/pics/PlotsNoCuts.pdf)
