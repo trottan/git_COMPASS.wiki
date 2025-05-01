@@ -7,6 +7,8 @@
 # April 25th, 2025
 * I created new bins for xB and 2D bins of xB and Q2.
   *  I made a new presentation with more info on the motivation
+* Created and refind script to extract SDMEs without background
+  * Still a work in progress
 
 
 # April 11th, 2025
