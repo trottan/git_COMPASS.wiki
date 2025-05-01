@@ -1,3 +1,13 @@
+# May 2nd, 2025
+* Created extraction of SDME for Mu+ (negative pol) and Mu- (positive pol) 
+* Bakur started an event cross-check
+  * He is out of the office for the week, so I am awaiting to hear back about his cuts.
+
+# April 25th, 2025
+* I created new bins for xB and 2D bins of xB and Q2.
+  *  I made a new presentation with more info on the motivation
+
+
 # April 11th, 2025
 * Completed the 1D binning interpolate function to remove the background from the rho events
   * see my presentation (slide 33-50) for all the plots for subtraction the background, using this function and reweighting W for hepgen and comparison between the two
