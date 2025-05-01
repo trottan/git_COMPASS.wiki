@@ -11,4 +11,4 @@ Next are the plots after all variables have been cut:
 **Note kinematic cuts are shown directly on plots; These are not intended to be shown outside this one pdf**
 
 For a direct comparison to clas12 pass2, please note a similar page on its wiki: 
-https://github.com/trottan/Clas12_Rho_Analysis/wiki/Pass2 **File not uploaded yet**
+https://github.com/trottan/Clas12_Rho_Analysis/wiki/Pass2 
