@@ -2,7 +2,7 @@
 * Created extraction of SDME for Mu+ (negative pol) and Mu- (positive pol) 
 * Bakur started an event cross-check
   * He is out of the office for the week, so I am awaiting to hear back about his cuts.
-* updating plots for kinematics as I am using the uDSTS instead of mDST (There shouldn't be any difference)
+* updating plots for kinematics as I am using the uDSTS instead of mDST (There shouldn't be any major difference)
 
 # April 25th, 2025
 * I created new bins for xB and 2D bins of xB and Q2.
