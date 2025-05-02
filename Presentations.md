@@ -1,7 +1,8 @@
 These are the internal presentations for the rho COMPASS analysis on extracting SDME
 # Internal UCONN MEETINGS:
 Ongoing rho Presentation:
-[rhoAnalysisCompass.pdf](https://github.com/trottan/git_COMPASS/blob/main/presentation/rhoAnalysisCompass.pdf)
+[General Updates](https://github.com/trottan/git_COMPASS/blob/main/presentation/rhoAnalysisCompass.pdf)
+[More Fleshed Out with Motivation and Method Section](https://github.com/trottan/git_COMPASS/blob/main/presentation/rho_ExtractionofSDMEs.pdf)
 
 [Rho_COMPASS_CLAS12.pdf](https://github.com/trottan/git_COMPASS/blob/main/presentation/Rho_COMPASS_CLAS12.pdf)
 
