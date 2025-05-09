@@ -1,3 +1,10 @@
+# May 9th, 2025
+* Bakur and I have prefect matching on our data
+  * both same charged hadrons and opposite charge hadron events
+* Created plots for the average and difference for each SDME
+  * it is in my weekly presentation https://github.com/trottan/git_COMPASS/blob/main/presentation/rho_ExtractionofSDMEs.pdf
+
+
 # May 2nd, 2025
 * Created extraction of SDME for Mu+ (negative pol) and Mu- (positive pol) 
 * Bakur started an event cross-check
